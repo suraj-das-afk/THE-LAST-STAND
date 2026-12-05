@@ -1,0 +1,19 @@
+﻿# Godot generated cache
+.godot/
+
+# Exported builds
+/Executable File/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Editor and IDE files
+.vscode/
+.idea/
