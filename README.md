@@ -1,85 +1,120 @@
 # ⚔️ APEX LAST STAND
 
-### A 2D Action Adventure Game Built with Godot Engine
+### 2D Action Game | Godot Engine 4.7.2 | GDScript
 
-A 2D action game featuring 8-direction movement, enemy AI, animated characters, and combat mechanics. Currently in active development.
+A 2D action game currently in development, featuring 8-direction character movement, animated characters, enemy AI, combat mechanics, and a custom-built world.
 
 <p align="center">
-  **▶ [WATCH GAMEPLAY DEMO](gameplay-demo.mp4)**
+  <a href="gameplay-demo.mp4">
+    <strong>▶ WATCH GAMEPLAY DEMO</strong>
+  </a>
 </p>
 
 ---
 
-## 🎮 Gameplay Preview
+## 🎮 Gameplay Showcase
 
-Explore the current gameplay, combat mechanics, and world design.
+Get a look at the current gameplay build, combat, character movement, and environment.
 
-[▶ Watch the Gameplay Demo](gameplay-demo.mp4)
+[▶ Watch the APEX LAST STAND Gameplay Demo](gameplay-demo.mp4)
 
 ## 📸 Screenshots
 
-*Screenshots from the current development build.*
+### Gameplay Preview
 
-<!-- Add your screenshot images here using:
-![Gameplay](screenshots/YOUR-IMAGE-NAME.png)
--->
+![APEX LAST STAND Gameplay](screenshots/gameplay-preview.jpg)
 
-## ✨ Features
+### World Design
 
-- 8-direction character movement
+![World Map Overview](screenshots/world-map-overview.jpg)
+
+![Water Tileset Editor](screenshots/water-tileset-editor.jpg)
+
+### Character Development
+
+![Player Animation Setup](screenshots/player-animation-setup.jpg)
+
+![Player Collision Setup](screenshots/player-collision-setup.jpg)
+
+![Skeleton Animation Setup](screenshots/skeleton-animation-setup.jpg)
+
+---
+
+## ✨ Current Features
+
+- 2D 8-direction character movement
 - Animated player character
-- Enemy AI and combat
+- Enemy AI
 - Enemy health system
-- Character animations
+- Combat and attack mechanics
+- Character animation systems
 - Custom 2D world and environment
 - Tile-based level design
+- Water and terrain design
 
-## 🛠️ Built With
+## 🛠️ Technologies
 
-| Technology | Purpose |
+| Technology | Usage |
 |---|---|
-| Godot Engine 4.7.2 | Game engine |
-| GDScript | Game programming |
-| 2D TileMap | World and environment design |
+| Godot Engine 4.7.2 | Game development |
+| GDScript | Gameplay programming |
+| TileMapLayer | 2D environment design |
 | AnimatedSprite2D | Character animations |
+| Git & GitHub | Version control |
 
 ## 📁 Project Structure
 
 ```text
-APEX-LAST-STAND/
-├── assets/
-├── audio/
-├── resources/
-├── scenes/
-├── screenshots/
-├── scripts/
-├── ui/
-├── gameplay-demo.mp4
-├── project.godot
+THE-LAST-STAND/
+├── assets/                  # Game assets
+├── audio/                   # Audio resources
+├── resources/               # Game resources
+├── scenes/                  # Game scenes
+├── screenshots/             # Development screenshots
+├── scripts/                 # GDScript files
+├── ui/                      # User interface
+├── gameplay-demo.mp4        # Gameplay recording
+├── project.godot            # Godot configuration
 └── README.md
 ```
 
 ## 🚀 Getting Started
 
-1. Install [Godot Engine](https://godotengine.org/).
-2. Clone this repository.
-3. Open Godot Project Manager.
-4. Click **Import**.
+### Requirements
+
+- Godot Engine 4.7.2 or compatible Godot 4 version
+- Windows, Linux, or another supported Godot platform
+
+### Installation
+
+1. Clone this repository:
+
+   ```bash
+   git clone https://github.com/suraj-das-afk/THE-LAST-STAND.git
+   ```
+
+2. Open Godot Project Manager.
+3. Select **Import**.
+4. Locate the downloaded project folder.
 5. Select `project.godot`.
-6. Open the project and run the game.
+6. Open the project and run it.
 
 ## 📌 Development Status
 
-**In Development**
+**Currently in Development**
 
-New gameplay mechanics, environments, animations, and improvements are being developed.
+APEX LAST STAND is an ongoing game development project. New gameplay systems, environments, animations, and improvements are being developed.
 
 ## 👨‍💻 Developer
 
 **Suraj Das**
 
-Game Developer | Godot Engine | GDScript
+Game Development | Godot Engine | GDScript
+
+[GitHub Profile](https://github.com/suraj-das-afk)
 
 ---
 
-*Thanks for checking out APEX LAST STAND!*
+<p align="center">
+  Made with Godot Engine
+</p>
